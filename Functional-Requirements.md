@@ -13,4 +13,6 @@
 |9| Users should be able to favorite their local store|Low|None|
 |10| Users should be able to create their own account|Medium|None|
 |11| Users should input a password to gain access|High|None|
+|12| Users should be able to pay for curbside service|Medium|None|
+|13| Users should be able to save their credit card|Medium|None|
 
