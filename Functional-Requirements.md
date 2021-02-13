@@ -7,3 +7,7 @@
 |3| Users should be able to search coupons|High|None|
 |4| Users should be able to communicate with Managers|Medium|None|
 |5| Users should be able to find the nearest grocery store|Low|None|
+|6| Users should be able to favorite common foods|Low| None|
+|7| Users should be able to report inaccurate prices|Medium|None|
+|8| Users should be able to order curbside pickup|Low|None|
+|9| Users should be able to favorite their local store|Low|None|
