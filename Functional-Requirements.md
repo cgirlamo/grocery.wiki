@@ -8,8 +8,8 @@
 |4| Users should be able to communicate with Managers|Medium|None|
 |5| Users should be able to find the nearest grocery store|Low|None|
 |6| Users should be able to favorite common foods|Low| None|
-|7| Users should be able to report inaccurate prices|Medium|None|
-|8| Users should be able to order curbside pickup|Low|None|
+|7| Users should be able to report inaccurate prices to a manager|Medium|None|
+|8| Users should be able to order curbside pickup with a cashier|Low|None|
 |9| Users should be able to favorite their local store|Low|None|
 |10| Users should be able to create their own account|Medium|None|
 |11| Users should input a password to gain access|High|None|
