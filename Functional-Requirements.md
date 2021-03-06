@@ -16,6 +16,7 @@
 |12| Users should be able to pay the cashier|Medium|None|
 |13| Users should be able to save their credit card|Medium|None|
 |14| Users should be able to get curbside service from the cashier|Low|None|
+|15|Login|High|None|
 |15| In Person Shopping|Medium|Includes on shop for groceries|
 |16| Online Shopping| Medium| Includes on shop for groceries|
 |17| Pay Online|High| Extends on Pay|
