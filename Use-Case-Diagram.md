@@ -1,1 +1,0 @@
-<img src ='https://raw.githubusercontent.com/cgirlamo/grocery/master/pics/GroceryUseCase.png' width = "75%" height = "75%" />
